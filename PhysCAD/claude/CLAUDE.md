@@ -1,0 +1,5 @@
+- Units: mm and degrees.
+- Put every size in a named parameter; fully constrain sketches (dof 0).
+- State expected volume and bounding box before modelling; check with inspect_body after each stage.
+- Name every feature. Never guess missing dimensions; ask.
+- Save .physcad first, then export STEP.
